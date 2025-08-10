@@ -1,0 +1,14 @@
+{
+  "name": "tomoro-creator",
+  "version": "1.0.0",
+  "description": "Script to automate Tomoro account creation with manual input.",
+  "main": "register.js",
+  "type": "module",
+  "scripts": {
+    "start": "node register.js"
+  },
+  "dependencies": {
+    "crypto": "^1.0.1",
+    "inquirer": "^9.2.19"
+  }
+}
